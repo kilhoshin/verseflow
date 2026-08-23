@@ -1,0 +1,9 @@
+# Raw upstream downloads used by tools/build-data.mjs.
+# Safe to delete; the builder re-fetches whatever is missing.
+.cache/
+
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log

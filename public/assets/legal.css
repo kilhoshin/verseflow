@@ -1,0 +1,92 @@
+/* ==========================================================================
+   VerseFlow — legal/static pages (privacy, terms, about)
+   Deliberately standalone: does not depend on styles.css, so it can never
+   be broken by changes to the app shell (which relies on a fixed-viewport,
+   overflow:hidden body).
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+  --bg: #07080e;
+  --surface: rgba(255, 255, 255, 0.04);
+  --line: rgba(255, 255, 255, 0.1);
+  --text: #e9ecf6;
+  --text-dim: #a3a9c0;
+  --accent: #7b6cff;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Pretendard Variable", Pretendard,
+    "Segoe UI Variable Text", "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --bg: #f6f4ef;
+    --surface: rgba(28, 24, 18, 0.04);
+    --line: rgba(35, 30, 22, 0.13);
+    --text: #1c1a22;
+    --text-dim: #575466;
+    --accent: #5a45e0;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 56px 20px 96px;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-dim);
+  text-decoration: none;
+  margin-bottom: 28px;
+}
+.back:hover { color: var(--accent); }
+
+h1 { font-size: 26px; margin: 0 0 6px; }
+.updated { font-size: 13px; color: var(--text-dim); margin: 0 0 40px; }
+
+h2 { font-size: 17px; margin: 36px 0 10px; }
+p, li { font-size: 14.5px; color: var(--text-dim); }
+ul, ol { padding-left: 20px; }
+a { color: var(--accent); }
+
+table { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 13.5px; }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--text); font-weight: 600; }
+td { color: var(--text-dim); }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin: 24px 0;
+}
+
+footer.legal-foot {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--text-dim);
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+footer.legal-foot a { color: var(--text-dim); }
+footer.legal-foot a:hover { color: var(--accent); }

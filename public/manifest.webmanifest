@@ -1,0 +1,20 @@
+{
+  "name": "VerseFlow — 성경 대조 뷰어",
+  "short_name": "VerseFlow",
+  "description": "개역한글·BSB·KJV·WEB·和合本·RVR 다국어 병렬 성경 뷰어. 출처가 붙은 본문을 원클릭 복사, 100% 오프라인 지원.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07080e",
+  "theme_color": "#0a0b12",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%236d5efc'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='30' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M144 128h144a80 80 0 0 1 80 80v176H224a80 80 0 0 0-80 80z'/%3E%3Cpath d='M256 160v224'/%3E%3C/g%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
